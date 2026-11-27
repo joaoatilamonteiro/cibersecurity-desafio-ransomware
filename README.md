@@ -23,8 +23,8 @@ Este projeto é um **simulador de ransomware educacional** que criptografa e des
 
 ransomware_project/
 │
-├── encrypt.py        # Script para criptografar arquivos
-├── decrypt.py        # Script para descriptografar arquivos
+├── encrypter.py        # Script para criptografar arquivos
+├── decrypter.py        # Script para descriptografar arquivos
 ├── pasta/            # Pasta com arquivos de texto para teste
 │
 │   ├── copia.txt
